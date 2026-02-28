@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #efe7db;
+  color: #333;
+}
+
+.Title {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  background-color: #ddd1bc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 2px solid #bbaa8c;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  z-index: 10;
+}
+
+.Title h1 {
+  margin: 0;
+  font-size: 32px;
+  font-style: italic;
+}
+
+.container {
+  margin-top: 100px;
+  padding: 20px;
+}
+
+.card {
+  background: #f7f3ec;
+  border: 1px solid #bbaa8c;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  margin-top: 0;
+  color: #6a5d4d;
+}
+
+.galerie h2 {
+  margin-top: 0;
+  color: #6a5d4d;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.2);
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.03);
+}
+
+.horaire ul {
+  list-style: none;
+  padding: 0;
+}
+
+.horaire li {
+  margin: 5px 0;
+}
+
+.socials {
+  margin-top: 10px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items:center;
+  gap:8px;
+  padding: 10px 15px;
+  margin-right: 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+.btn img{
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.facebook {
+  background-color: #3b5998;
+}
+
+.instagram {
+  background-color: #d6249f;
+}
+
+/*opti mobile*/
+@media (max-width:600px) {
+  .Title {
+    height:55x;
+  }
+
+  .Title h1 {
+    font-size:24px;
+  }
+  .container {
+    margin-top:80px;
+    padding:15px;
+  }
+
+  .btn {
+    padding:8px 12px;
+    font-size:14px;
+  }
+}
